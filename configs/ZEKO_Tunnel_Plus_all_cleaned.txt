@@ -1,0 +1,923 @@
+⚡ ZEKO Tunnel Plus - Decrypted Configs
+Version: 27.513
+Servers: 40 | Networks: 218
+============================================================
+
+### SERVERS ###
+--------------------------------------------------
+Name: PREMIUM SERVER {01} | Subname: Super | fast🎮⚡ | Protocol: 1
+IP/Host: 51.210.183.112
+OpenVPNTCPPort: 143
+OpenVPNSSLPort: 443
+Username: racevpn-inr9hk
+Password: vz09ijn3
+--------------------------------------------------
+Name: PREMIUM SERVER {02} | Subname: Super | fast🎮⚡ | Protocol: 1
+IP/Host: 141.95.29.47
+OpenVPNTCPPort: 143
+OpenVPNSSLPort: 443
+Username: racevpn-1tu638
+Password: 0j615biq
+--------------------------------------------------
+Name: PREMIUM SERVER {03} | Subname: Super | fast🎮⚡ | Protocol: 1
+IP/Host: 51.158.147.186
+OpenVPNTCPPort: 1194
+OpenVPNSSLPort: 443
+Username: racevpn-l2hv05
+Password: 8rqld7uj
+--------------------------------------------------
+Name: PREMIUM SERVER {04} | Subname: Super | fast🎮⚡ | Protocol: 1
+IP/Host: 172.237.159.224
+OpenVPNTCPPort: 80
+OpenVPNSSLPort: 443
+Username: boostvpnUS
+Password: boostvpnUS
+--------------------------------------------------
+Name: PREMIUM SERVER {05} | Subname: Super | fast🎮⚡ | Protocol: 1
+IP/Host: 51.158.147.186
+OpenVPNTCPPort: 1194
+OpenVPNSSLPort: 443
+Username: racevpn-9siczr
+Password: amzkne1t
+--------------------------------------------------
+Name: Surfer without limits{💯} | Subname: يعمل ع اتصالات + اورنج | Protocol: 1
+IP/Host: 172.239.124.4
+OpenVPNTCPPort: 80
+OpenVPNSSLPort: 80
+Username: north
+Password: africa
+--------------------------------------------------
+Name: 6ewJb0w/7iN8FvK1gJ2iD+bxJGxH3e2koyWh7yZp+0LBVnOoWp1tUlDm8Wbns9ez | Subname: ZEKO Tunnel Plus🥇 | Protocol: 1
+IP/Host: vsa7.dozapp.xyz
+OpenVPNTCPPort: 80
+OpenVPNSSLPort: 80
+Username: edozlitedoings
+Password: doingsedozlite
+--------------------------------------------------
+Name: Viofo fayiq{2️⃣} | Subname: VIP⚡ | Protocol: 1
+IP/Host: vsa7.dozapp.xyz
+OpenVPNTCPPort: 80
+OpenVPNSSLPort: 80
+Username: edozlitedoings
+Password: doingsedozlite
+--------------------------------------------------
+Name: Serrafer View[3️⃣] | Subname: VIP⚡ | Protocol: 1
+IP/Host: vsa7.dozapp.xyz
+OpenVPNTCPPort: 80
+OpenVPNSSLPort: 22
+Username: edozlitedoings
+Password: doingsedozlite
+--------------------------------------------------
+Name: ⚡ Ultrasonic  | Subname: 🛡️VIP | Protocol: 0
+IP/Host: eu11.dev-zoom.buzz~eu12.dev-zoom.buzz~eu13.dev-zoom.buzz~eu14.dev-zoom.buzz~eu15.dev-zoom.buzz~eu16.dev-zoom.buzz
+OpenVPNTCPPort: 1194
+OpenVPNSSLPort: 443
+--------------------------------------------------
+Name: ServerGold {1️⃣}🟢 | Subname: Super | fast🎮⚡ | Protocol: 0
+IP/Host: eu11.dev-zoom.buzz~eu12.dev-zoom.buzz~eu13.dev-zoom.buzz~eu14.dev-zoom.buzz~eu15.dev-zoom.buzz~eu16.dev-zoom.buzz
+OpenVPNTCPPort: 1194
+OpenVPNSSLPort: 443
+--------------------------------------------------
+Name: ServerGold {2️⃣}🟢 | Subname: Super | fast🎮⚡ | Protocol: 0
+IP/Host: eu11.dev-zoom.buzz~eu12.dev-zoom.buzz~eu13.dev-zoom.buzz~eu14.dev-zoom.buzz~eu15.dev-zoom.buzz~eu16.dev-zoom.buzz
+OpenVPNTCPPort: 1194
+OpenVPNSSLPort: 443
+--------------------------------------------------
+Name: ServerGold {3️⃣}🟢 | Subname: Super | fast🎮⚡ | Protocol: 0
+IP/Host: eu7.dev-zoom.buzz  
+OpenVPNTCPPort: 1194
+OpenVPNSSLPort: 443
+--------------------------------------------------
+Name: ServerGold {4️⃣}🟢 | Subname: Super | fast🎮⚡ | Protocol: 0
+IP/Host: eu9.dev-zoom.buzz  
+OpenVPNTCPPort: 1194
+OpenVPNSSLPort: 443
+--------------------------------------------------
+Name: ServerGold {5️⃣}🟢 | Subname: Super | fast🎮⚡ | Protocol: 0
+IP/Host: eu4.dev-zoom.buzz  
+OpenVPNTCPPort: 1194
+OpenVPNSSLPort: 443
+--------------------------------------------------
+Name: ServerGold {6️⃣}🟢 | Subname: Super | fast🎮⚡ | Protocol: 0
+IP/Host: eu5.dev-zoom.buzz  
+OpenVPNTCPPort: 1194
+OpenVPNSSLPort: 443
+--------------------------------------------------
+Name: ServerGold {7️⃣}🟢 | Subname: Super | fast🎮⚡ | Protocol: 0
+IP/Host: eu3.dev-zoom.buzz  
+OpenVPNTCPPort: 1194
+OpenVPNSSLPort: 443
+--------------------------------------------------
+Name: ServerGold {8️⃣}🟢 | Subname: Super | fast🎮⚡ | Protocol: 0
+IP/Host: eu10.dev-zoom.buzz  
+OpenVPNTCPPort: 1194
+OpenVPNSSLPort: 443
+--------------------------------------------------
+Name:  ServerGold {9️⃣}🟢 | Subname: Super | fast🎮⚡ | Protocol: 0
+IP/Host: eu2.dev-zoom.buzz  
+OpenVPNTCPPort: 1194
+OpenVPNSSLPort: 443
+--------------------------------------------------
+Name: ServerGold {🔟}🟢 | Subname: Super | fast🎮⚡ | Protocol: 0
+IP/Host: eu8.dev-zoom.buzz  
+OpenVPNTCPPort: 1194
+OpenVPNSSLPort: 443
+--------------------------------------------------
+Name: Server  - VIPV2 (1) | Subname: ZEKO Tunnel Plus🥇 | Protocol: 3
+IP/Host: gr2.grantbantom.com
+OpenVPNTCPPort: 0
+OpenVPNSSLPort: 0
+V2Ray Host: gr2.grantbantom.com | UUID: c1af7975-db67-407f-a194-38d70d545618 | Path: /dkws
+--------------------------------------------------
+Name: Server  - VIPV2 (2) | Subname: ZEKO Tunnel Plus🥇 | Protocol: 3
+IP/Host: gr2.grantbantom.com
+OpenVPNTCPPort: 0
+OpenVPNSSLPort: 0
+V2Ray Host: gr2.grantbantom.com | UUID: c1af7975-db67-407f-a194-38d70d545618 | Path: /dkws
+--------------------------------------------------
+Name: Server  - VIPV2 (3) | Subname: ZEKO Tunnel Plus🥇 | Protocol: 3
+IP/Host: gr2.grantbantom.com
+OpenVPNTCPPort: 0
+OpenVPNSSLPort: 0
+V2Ray Host: gr2.grantbantom.com | UUID: c1af7975-db67-407f-a194-38d70d545618 | Path: /dkws
+--------------------------------------------------
+Name: Server  - VIPV2 (4) | Subname: ZEKO Tunnel Plus🥇 | Protocol: 3
+IP/Host: freeceshi6.frii.site
+OpenVPNTCPPort: 0
+OpenVPNSSLPort: 0
+V2Ray Host: freeceshi6.frii.site | UUID: 53bbdad4-2f4e-45db-8df4-fa491a6a7227 | Path: /proxyip=ProxyIP.JP.CMLiussss.net
+--------------------------------------------------
+Name: Server  - VIPV2 (5) | Subname: ZEKO Tunnel Plus🥇 | Protocol: 3
+IP/Host: freeceshi6.frii.site
+OpenVPNTCPPort: 0
+OpenVPNSSLPort: 0
+V2Ray Host: freeceshi6.frii.site | UUID: 53bbdad4-2f4e-45db-8df4-fa491a6a7227 | Path: /proxyip=ProxyIP.JP.CMLiussss.net
+--------------------------------------------------
+Name: UDP Server -VIP(01)🌐 | Subname: ZEKO Tunnel Plus🥇 | Protocol: 2
+IP/Host: udp5.zivpn.com
+OpenVPNTCPPort: 6000-9500
+OpenVPNSSLPort: 0
+Username: hu``hqb`c
+Password: spiR3-2+ast-TI-a0t#8
+--------------------------------------------------
+Name: UDP Server -VIP(02)🌐 | Subname: Universal speed🌍 | Protocol: 2
+IP/Host: 135.125.205.76
+OpenVPNTCPPort: 9501-13000
+OpenVPNSSLPort: 0
+Username: hu``hqb`c
+Password: spiR3-2+ast-TI-a0t#8
+--------------------------------------------------
+Name: UDP Server -VIP(03)🌐 | Subname: Universal speed💯 | Protocol: 2
+IP/Host: 51.161.9.44
+OpenVPNTCPPort: 9501-13000
+OpenVPNSSLPort: 0
+Username: hu``hqb`c
+Password: spiR3-2+ast-TI-a0t#8
+--------------------------------------------------
+Name: Seraver Plus(1) | Subname: VIP⚡ | Protocol: 4
+IP/Host: ben.northsmarty.co.uk
+OpenVPNTCPPort: 0
+OpenVPNSSLPort: 0
+Username: testt
+Password: testt
+--------------------------------------------------
+Name: seraver Gold(2) | Subname: VIP🌐 | Protocol: 4
+IP/Host: x.m-90.xyz
+OpenVPNTCPPort: 0
+OpenVPNSSLPort: 0
+Username: ssh
+Password: xxxx
+--------------------------------------------------
+Name: Seraver fayeq(3) | Subname: VIP💯 | Protocol: 4
+IP/Host: x.m-90.pro
+OpenVPNTCPPort: 0
+OpenVPNSSLPort: 0
+Username: xxx
+Password: xxxx
+--------------------------------------------------
+Name: 🟢ServerVIP 0️⃣1️⃣🚀 | Subname: 📶 Server Protocol | Protocol: 0
+IP/Host: 77.216.157.115
+OpenVPNTCPPort: 1194
+OpenVPNSSLPort: 443
+--------------------------------------------------
+Name: 🟢ServerVIP 0️⃣2️⃣🚀 | Subname: 📶  Server Protocol | Protocol: 0
+IP/Host: 77.216.174.33
+OpenVPNTCPPort: 1194
+OpenVPNSSLPort: 443
+--------------------------------------------------
+Name: 🟢ServerVIP 0️⃣3️⃣🚀 | Subname: 📶 Server Protocol | Protocol: 0
+IP/Host: 149.56.208.180
+OpenVPNTCPPort: 1194
+OpenVPNSSLPort: 443
+--------------------------------------------------
+Name: 🟢ServerVIP 0️⃣4️⃣🚀 | Subname: 📶  Server Protocol | Protocol: 0
+IP/Host: 137.74.164.34
+OpenVPNTCPPort: 1194
+OpenVPNSSLPort: 443
+--------------------------------------------------
+Name: 🟢ServerVIP 0️⃣5️⃣🚀 | Subname: 📶 Server Protocol | Protocol: 0
+IP/Host: 169.58.156.196
+OpenVPNTCPPort: 1194
+OpenVPNSSLPort: 443
+--------------------------------------------------
+Name: 🟢ServerVIP 0️⃣6️⃣🚀 | Subname: 📶 Server Protocol | Protocol: 0
+IP/Host: 77.216.157.109
+OpenVPNTCPPort: 1194
+OpenVPNSSLPort: 443
+--------------------------------------------------
+Name: 🟢ServerVIP 0️⃣7️⃣🚀 | Subname: 📶 Server Protocol | Protocol: 0
+IP/Host: 173.212.192.204
+OpenVPNTCPPort: 1194
+OpenVPNSSLPort: 443
+--------------------------------------------------
+Name: 🟢ServerVIP 0️⃣8️⃣🚀 | Subname: 📶 Server Protocol | Protocol: 0
+IP/Host: 169.58.154.138
+OpenVPNTCPPort: 1194
+OpenVPNSSLPort: 443
+--------------------------------------------------
+Name: 🟢ServerVIP 0️⃣9️⃣🚀 | Subname: 📶 Server Protocol | Protocol: 0
+IP/Host: 141.95.109.177
+OpenVPNTCPPort: 1194
+OpenVPNSSLPort: 443
+
+============================================================
+### NETWORKS ###
+--------------------------------------------------
+Name: {1️⃣Wifi}رفع سرعه رواتر خلصان وي | Type: 3
+SNI: www.nagwa.com
+--------------------------------------------------
+Name: {2️⃣Wifi}رفع سرعه10جيجا رواتر وي | Type: 3
+SNI: tansik.digital.gov.eg
+--------------------------------------------------
+Name: {3️⃣Wifi26}تثبيت جيجات رواتر وي | Type: 3
+SNI: mail.mod.gov.eg
+--------------------------------------------------
+Name: {4️⃣Wifi26}استرجاع سرعه واي فاي | Type: 3
+SNI: designerstg.moss.gov.eg
+--------------------------------------------------
+Name: {5️⃣Wifi26}انترنت للرواتر الضعيف | Type: 3
+SNI: moa.gov.eg
+--------------------------------------------------
+Name: {6️⃣Wifi26}رواتر وي الضعيف   | Type: 3
+SNI: www.investinegypt.gov.eg
+--------------------------------------------------
+Name: 700Mega | Etisalat  | Type: 9
+Config: vless://1e444bf7-f850-40c0-9462-e0fb48af132a@209.94.61.245:443?path=%2Festefano&security=tls&encryption=none&host=jedeviensclient.gbp.ma&type=ws&sni=jedeviensclient.gbp.ma#%D8%AD%D9%85%D9%88%F0%9F%9F%A2%F0%9F%92%AF
+--------------------------------------------------
+Name: 500Mega | Etisalat  | Type: 9
+Config: vless://1e444bf7-f850-40c0-9462-e0fb48af132a@209.94.61.245:443?path=%2Festefano&security=tls&encryption=none&host=pst-sample.hcaptcha.com&type=ws&sni=pst-sample.hcaptcha.com#%D8%AD%D9%85%D9%88%F0%9F%9F%A2%F0%9F%92%AF
+--------------------------------------------------
+Name: {e&1000Etisalat}{اتصالات منصات | Type: 2
+Payload: PATCH / HTTP/1.1[crlf]Host: [rlb][crlf]Host: 172.66.172.209[crlf]Upgrade: websocket[crlf]Connection: Upgrade[crlf]User-Agent: [ua][crlf][crlf]
+--------------------------------------------------
+Name: [e&][Etisalat][اتصالات=300 | Type: 2
+Payload: PATCH / HTTP/1.1[crlf]Host: [rlb][crlf]Host: 104.19.230.21[crlf]Upgrade: websocket[crlf]Connection: Upgrade[crlf]User-Agent: [ua][crlf][crlf]
+--------------------------------------------------
+Name: {🟣}we= انترنت لخطوط وي | Type: 9
+Config: vmess://eyJhZGQiOiJ3d3cubmFnd2EuY29tIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJpcGEubGl0cm9ueC54eXoiLCJpZCI6IjU3ZDQ3NzU0LWU2ODMtNDRmYi05MWNmLTE5ODdhMjhhNTE3NSIsIm5ldCI6IndzIiwicGF0aCI6Ii92bWVzcyIsInBvcnQiOiI4MDgwIiwicHMiOiJIYW1vMvCfn6IiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Ii0tLSIsInYiOiIyIn0=
+--------------------------------------------------
+Name: {🟠}Orange= نت اورنج سوشيال | Type: 9
+Config: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.216:8080#%F0%9F%87%B3%F0%9F%87%B1%5B%D9%81%D9%88%D8%AF%D8%A7%D9%81%D9%88%D9%86%20%D8%B3%D9%88%D8%B4%D9%8A%D8%A7%D9%84%20%D8%AD%D9%85%D9%88%5D%20ss-NL
+--------------------------------------------------
+Name: {اتصالات وفودافون}{Vodafone} | Type: 2
+Payload: PATCH / HTTP/1.1[crlf]Host: [rlb][crlf]Host: freshgraduatestg.moss.gov.eg[crlf]Upgrade: websocket[crlf]Connection: Upgrade[crlf]User-Agent: [ua][crlf][crlf]
+--------------------------------------------------
+Name: 1️⃣فودافون كل يوم{Vodafone} | Type: 9
+Config: vmess://eyJhZGQiOiJ3d3cubmFnd2EuY29tIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJpcGEubGl0cm9ueC54eXoiLCJpZCI6IjU3ZDQ3NzU0LWU2ODMtNDRmYi05MWNmLTE5ODdhMjhhNTE3NSIsIm5ldCI6IndzIiwicGF0aCI6Ii92bWVzcyIsInBvcnQiOiI4MDgwIiwicHMiOiJIYW1vMvCfn6IiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Ii0tLSIsInYiOiIyIn0=
+--------------------------------------------------
+Name: 2️⃣{رفع سرعه الباقات}{3H+/4G} | Type: 9
+Config: vless://[id]@www.speedtest.net.cdn.cloudflare.net:443?path=[path]&security=tls&encryption=none&insecure=1&host=[server]&type=ws&allowInsecure=1&sni=[server]#vless%20twws
+--------------------------------------------------
+Name: نت لخطوط فودافون و اتصالات | Type: 9
+Config: vless://[id]@104.20.41.120:443?path=[path]&security=tls&encryption=none&insecure=1&host=[server]&type=ws&allowInsecure=1&sni=[server]#vless%20twws
+--------------------------------------------------
+Name: انترنت اتصالات + فودافون | Type: 9
+Config: vless://[id]@designerstg.moss.gov.eg:443?path=[path]&security=tls&encryption=none&insecure=1&host=[server]&type=ws&allowInsecure=1&sni=[server]#vless%20twws
+--------------------------------------------------
+Name: 1️⃣رفع سرعه رواتر اتصالات{Etisalat} | Type: 9
+Config: vmess://eyJhZGQiOiJ3d3cubmFnd2EuY29tIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJpcGEubGl0cm9ueC54eXoiLCJpZCI6IjU3ZDQ3NzU0LWU2ODMtNDRmYi05MWNmLTE5ODdhMjhhNTE3NSIsIm5ldCI6IndzIiwicGF0aCI6Ii92bWVzcyIsInBvcnQiOiI4MDgwIiwicHMiOiJIYW1vMvCfn6IiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Ii0tLSIsInYiOiIyIn0=
+--------------------------------------------------
+Name: 2️⃣رفع سرعه رواتر اتصالات{Etisalat} | Type: 8
+--------------------------------------------------
+Name: 3️⃣رفع سرعه رواتر اتصالات{Etisalat} | Type: 2
+Payload: PATCH / HTTP/1.1[crlf]Host: [rlb][crlf]Host: moss.gov.eg[crlf]Upgrade: websocket[crlf]Connection: Upgrade[crlf]User-Agent: [ua][crlf][crlf]
+--------------------------------------------------
+Name: {Wifi}{رفع رواتر اتصالات الهوائي} | Type: 9
+Config: trojan://30gbchanneltriall1655@146.59.103.71:443?security=tls&alpn=h2&headerType=none&fp=chrome&type=tcp&sni=easternbank.ap.gateway.mastercard.com#Hamo976
+--------------------------------------------------
+Name: 🟣Wifi |01رفع سرعه رواتر وي | Type: 9
+SNI: scorm.ekb.eg
+Config: vless://[id]@www.mlzamty.com:443?path=[path]&security=tls&encryption=none&insecure=1&host=[server]&type=ws&allowInsecure=1&sni=[server]#vless%20twws
+--------------------------------------------------
+Name: 🟣Wifi|رفع سرعه رواتر منتهي وي02 | Type: 9
+SNI: moa.gov.eg
+Config: vless://[id]@moa.gov.eg:443?path=[path]&security=tls&encryption=none&insecure=1&host=[server]&type=ws&allowInsecure=1&sni=[server]#vless%20twws
+--------------------------------------------------
+Name: 🟣Wifi |زياده السرعه في رواتر وي03 | Type: 9
+SNI: elpai.idsc.gov.eg
+Config: vless://[id]@172.67.75.213:443?path=[path]&security=tls&encryption=none&insecure=1&host=[server]&type=ws&allowInsecure=1&sni=[server]#vless%20twws
+--------------------------------------------------
+Name: 🟣Wifi |تعزيز سرعه رواتر وي04 | Type: 9
+Config: vless://[id]@www.investinegypt.gov.eg:443?path=[path]&security=tls&encryption=none&insecure=1&host=[server]&type=ws&allowInsecure=1&sni=[server]#vless%20twws
+--------------------------------------------------
+Name: فودافون كل الخطوط(Vodafone) | Type: 2
+Payload: GET / HTTP/1.1[crlf]Host: [host][crlf]Upgrade: websocket[crlf]Connection: Upgrade[crlf]User-Agent: [ua][crlf][crlf]
+--------------------------------------------------
+Name: {فودافون14}{Vodafone} | Type: 9
+Config: vless://[id]@ZEKO Tunnel Plus.ydns.eu:443?path=[path]&security=tls&encryption=none&insecure=1&host=[server]&type=ws&allowInsecure=1&sni=[server]#vless%20twws
+--------------------------------------------------
+Name: {1GBEtisalat}{خطوط اتصالات} | Type: 2
+Payload: PATCH / HTTP/1.1[crlf]Host: [rlb][crlf]Host: 104.20.41.120[crlf]Upgrade: websocket[crlf]Connection: Upgrade[crlf]User-Agent: [ua][crlf][crlf]
+--------------------------------------------------
+Name: {Vodafone}{3H+/4G} | Type: 2
+Payload: GET / HTTP/1.1[crlf]Host: [rlb][crlf]Connection: Upgrade[crlf]User-Agent: [ua][crlf]Upgrade: websocket[crlf][crlf]
+--------------------------------------------------
+Name: {Vodafone400}{خط الفودافون} | Type: 9
+Config: vless://[id]@wa3i.net:443?path=[path]&security=tls&encryption=none&insecure=1&host=[server]&type=ws&allowInsecure=1&sni=[server]#vless%20twws
+--------------------------------------------------
+Name: {Etisalat}{نت مجانا اتصالات} | Type: 9
+Payload: GET /cdn-cgi/trace HTTP/1.1[crlf]Host: Www.speedtest.net[crlf]Connection: Keep-Alive[crlf][crlf]GET-RAY / HTTP/1.1[crlf]Host: [rlb] [crlf]Upgrade: websocket [crlf][crlf]
+Config: vmess://eyJhZGQiOiJtb3NzLmdvdi5lZyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiaXBhLmxpdHJvbngueHl6IiwiaWQiOiI1N2Q0Nzc1NC1lNjgzLTQ0ZmItOTFjZi0xOTg3YTI4YTUxNzUiLCJuZXQiOiJ3cyIsInBhdGgiOiIvdm1lc3MiLCJwb3J0IjoiODA4MCIsInBzIjoiSGFtbzLwn5+iIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiItLS0iLCJ2IjoiMiJ9
+--------------------------------------------------
+Name: {Etisalat}{وفر الباقة} | Type: 9
+Config: trojan://30gbchanneltriall1655@146.59.103.71:443?security=tls&alpn=h2&headerType=none&fp=chrome&type=tcp&sni=ap.gateway.mastercard.com#Hamo976
+--------------------------------------------------
+Name: رمضان2026 | Etisalat 1 | Type: 9
+Config: vless://1afe3188-3c17-4fcf-ad94-652d508ab7a1@206.189.144.100:443?security=tls&encryption=none&headerType=none&type=tcp&sni=oauth2.gbp.ma#Hamo_%C2%BB
+--------------------------------------------------
+Name: رمضان2026 | Etisalat 2 | Type: 9
+Config: vless://1afe3188-3c17-4fcf-ad94-652d508ab7a1@206.189.144.100:443?security=tls&encryption=none&headerType=none&type=tcp&sni=easternbank.ap.gateway.mastercard.com#Hamo_%C2%BB
+--------------------------------------------------
+Name: رمضان2026 | Etisalat 3 | Type: 9
+Config: vless://1afe3188-3c17-4fcf-ad94-652d508ab7a1@206.189.144.100:443?security=tls&encryption=none&headerType=none&type=tcp&sni=3ds.mdp-eg.com#Hamo_%C2%BB
+--------------------------------------------------
+Name: اتصالات داتا فري بلس{Etisalat} | Type: 9
+Config: vless://[id]@three-cust-imgs.hcaptcha.com:443?path=[path]&security=tls&encryption=none&insecure=1&host=[server]&type=ws&allowInsecure=1&sni=[server]#vless%20twws
+--------------------------------------------------
+Name: {VIP} (Etisalat) - ZEKO🆔 | Type: 9
+Config: vless://[id]@104.19.230.21:443?path=[path]&security=tls&encryption=none&insecure=1&host=[server]&type=ws&allowInsecure=1&sni=[server]#vless%20twws
+--------------------------------------------------
+Name: {e&} Etisalat [V2] | Type: 9
+Config: vless://[id]@104.19.229.21:443?path=[path]&security=tls&encryption=none&insecure=1&host=[server]&type=ws&allowInsecure=1&sni=[server]#vless%20twws
+--------------------------------------------------
+Name: {e&} Etisalat [V2-VIP⚡] | Type: 9
+Config: vless://[id]@designerstg.moss.gov.eg:443?path=[path]&security=tls&encryption=none&insecure=1&host=[server]&type=ws&allowInsecure=1&sni=[server]#vless%20twws
+--------------------------------------------------
+Name: Wifi | سرعة رواتر وي {Speeds} | Type: 3
+SNI: www.civilaviation.gov.eg
+--------------------------------------------------
+Name: Wifi | سوبر وي {fast Net} | Type: 3
+SNI: www.moee.gov.eg
+--------------------------------------------------
+Name: رفع سرعة رواتر اتصالات - تثبيت - المزيد | Type: 3
+SNI: www.ucweb.com
+--------------------------------------------------
+Name: جميع رواتر we الخلصانه جيجات Wifi | Type: 3
+SNI: www.parliament.gov.eg
+--------------------------------------------------
+Name: رفع سرعة رواتر اتصالات بدون تقطيع{1️⃣} | Type: 3
+SNI: vcasdocs.cardinalcommerce.com
+--------------------------------------------------
+Name: تعزيز سرعة رواتر اتصالات  الخلصان باقة{2️⃣} | Type: 3
+SNI: Digitalpayment.etisalat.eg
+--------------------------------------------------
+Name:  نت لخط فودافون ببلاش(Vodafone) | Type: 2
+Payload: GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]User-Agent: [ua][crlf]Upgrade: websocket[crlf][crlf]
+--------------------------------------------------
+Name: خط فودافون اي نظام  - [Vodafone] | Type: 2
+Payload: GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]User-Agent: [ua][crlf]Upgrade: websocket[crlf][crlf]
+--------------------------------------------------
+Name: {Vodafone View}{نت فودافون} | Type: 9
+Config: vless://[id]@104.26.14.217:443?path=[path]&security=tls&encryption=none&insecure=1&host=[server]&type=ws&allowInsecure=1&sni=[server]#vless%20twws
+--------------------------------------------------
+Name: {Vodafone}{Net4K} | Type: 9
+Config: vless://[id]@apihamoeg.ydns.eu:443?path=[path]&security=tls&encryption=none&insecure=1&host=[server]&type=ws&allowInsecure=1&sni=[server]#vless%20twws
+--------------------------------------------------
+Name: {1GBVodafone}{فودا نت يومي} | Type: 2
+Payload: GET / HTTP/1.1[crlf]Host: [rlb][crlf]Upgrade: websocket[crlf]Connection: Upgrade[crlf]User-Agent: [ua][crlf][crlf]
+--------------------------------------------------
+Name: (Vodafone)𝗢𝗻𝗙𝗶𝗿𝗲𝟮𝟬𝟮𝟲🎁🔥 | Type: 2
+Payload: GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]User-Agent: [ua][crlf]Upgrade: websocket[crlf][crlf]
+--------------------------------------------------
+Name: مُسرّع الراوتر وي الخلصان (①🔋)Wifi | Type: 3
+SNI: psm.gov.eg
+--------------------------------------------------
+Name: رفع سرعات رواتر وي (WE+) [②🔋]Wifi | Type: 3
+SNI: scorm.ekb.eg
+--------------------------------------------------
+Name: [رفع سرعة رواترwe = جيجات فري]Wifi | Type: 3
+SNI: repository.ekb.eg
+--------------------------------------------------
+Name: جميع شبكات اتصالات نت للداتا الفاضيه(Etisalat) | Type: 3
+SNI: secure-acs2ui-bk2-indmum-mumrdc.wibmo.com
+--------------------------------------------------
+Name: تثبيت ميجات السوشيال خطوط اتصالات Etisalat | Type: 3
+SNI: ap.gateway.mastercard.com
+--------------------------------------------------
+Name: خط اتصالات ببلاش لكل الخطوط اون فاير Etisalat | Type: 3
+SNI: paysecure.islamicbank.ps
+--------------------------------------------------
+Name: تثبيت جيجات واي فاي اتصالات[1️⃣] | Type: 3
+SNI: Digitalpayment.etisalat.eg
+--------------------------------------------------
+Name: تثبيت رواتر اتصالات المشحون[2️⃣] | Type: 3
+SNI: sama3ny.etisalat.com.eg
+--------------------------------------------------
+Name: رفع وتثبيت جيجات رواتر اتصالات{3️⃣} | Type: 3
+SNI: wifi.etisalat.com.eg
+--------------------------------------------------
+Name: تثبيت باقات رواتر اتصالات[4️⃣] | Type: 3
+SNI: mam.etisalat.com.eg
+--------------------------------------------------
+Name: جيجات انترنت باقات سوبر ساعات[ 1 ]Etisalat | Type: 3
+SNI: help.x.com
+--------------------------------------------------
+Name: خط اتصالات رفع سرعة باقات سوبر ساعات[ 2 ]Etisalat | Type: 3
+SNI: click.snapchat.com
+--------------------------------------------------
+Name:  جيجات نت ورفع باقه سوبر ساعات السوشيال[ 3 ]Etisalat | Type: 3
+SNI: maps.google.com
+--------------------------------------------------
+Name:  { انترنت متجدد يوميا }➊Vodafone | Type: 9
+Config: vless://[id]@dns-true.tikinternet.com:443?path=[path]&security=tls&encryption=none&insecure=1&host=[server]&type=ws&allowInsecure=1&sni=[server]#vless%20twws
+--------------------------------------------------
+Name: { نظام14قرش او فلكس }➋Vodafone | Type: 9
+Config: vless://[id]@testfort.payfort.com:443?path=[path]&security=tls&encryption=none&insecure=1&host=[server]&type=ws&allowInsecure=1&sni=[server]#vless%20twws
+--------------------------------------------------
+Name:  باقات الفليكس المستهلكه➌Vodafone | Type: 9
+Config: vless://[id]@www.speedtest.net.cdn.cloudflare.net:443?path=[path]&security=tls&encryption=none&insecure=1&host=[server]&type=ws&allowInsecure=1&sni=[server]#vless%20twws
+--------------------------------------------------
+Name: Vodafone 𝗙𝗿𝗲𝗲 𝗜𝗻𝘁𝗲𝗿𝗻𝗲𝘁 | Type: 2
+Payload: GET /cdn-cgi/MERGE HTTP/1.1[crlf]Host: checkout.payfort.com[crlf][crlf][split]CF-RAY / HTTP/1.1[crlf]Host: [rlb][crlf]Upgrade: Websocket[crlf]Connection: Keep-Alive[crlf]User-Agent: [ua][crlf]Upgrade: websocket[crlf][crlf]
+--------------------------------------------------
+Name: Vodafone 𝗙𝗿𝗲𝗲 Flex📡 | Type: 2
+Payload: GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]User-Agent: [ua][crlf]Upgrade: websocket[crlf][crlf]
+--------------------------------------------------
+Name: اتصالات خط الثانويه{Etisalat} | Type: 3
+SNI: hmt-elegant-rosalind.hcaptcha.com
+--------------------------------------------------
+Name: انترنت لخطوط وي و ثانوي | Type: 9
+Config: vless://[id]@www.nagwa.com:443?path=[path]&security=tls&encryption=none&insecure=1&host=[server]&type=ws&allowInsecure=1&sni=[server]#vless%20twws
+--------------------------------------------------
+Name: نت لجميع خطوط وي نظام ثانوي(01) | Type: 3
+SNI: tansik.digital.gov.eg
+--------------------------------------------------
+Name: انترنت لخط وي بعض الانظامه📖📚{02} | Type: 3
+SNI: apistg.museum.presidency.eg
+--------------------------------------------------
+Name: انترنت ثانوي + العادي لخطوط وي{03} | Type: 3
+SNI: calc.pokemonshowdown.com
+--------------------------------------------------
+Name: نت لكل خطوط وي الثانوية{04} | Type: 3
+SNI: moe.gov.eg
+--------------------------------------------------
+Name: لبعض خطوط وي انترنت بعد الاستهلاك | Type: 3
+SNI: lmsprogram.te.eg
+--------------------------------------------------
+Name: رفع سرعات رواتر we = تثبيت رواتر اتصالات | Type: 3
+SNI: payments.digital.gov.eg
+--------------------------------------------------
+Name: تثبيت جيجات واي فاي اتصالات لمدة شهرEtisalat | Type: 3
+SNI: mab.etisalat.com.eg
+--------------------------------------------------
+Name: رفع سرعة رواتر اتصالات الخلصانEtisalat | Type: 2
+Payload: GET /cdn-cgi/MERGE HTTP/1.1[crlf]Host: vcasdocs.cardinalcommerce.com[crlf][crlf][split]CF-RAY / HTTP/1.1[crlf]Host: [rlb][crlf]Upgrade: Websocket[crlf]Connection: Keep-Alive[crlf]User-Agent: [ua][crlf]Upgrade: websocket[crlf][crlf]
+--------------------------------------------------
+Name: رفع سرعة رواتر اورنج الانترنت الخلصانWifi | Type: 3
+SNI: speedtest.orange.eg
+--------------------------------------------------
+Name: رفع سرعة رواتر فودافون الخلصان - بعض الرواتر | Type: 3
+SNI: aun.edu.eg
+--------------------------------------------------
+Name: اتصالات نظام العيله مع خط أورنج ببلاش | Type: 2
+Payload: HTTP/1.6 200 ok[crlf]Host: checkout.payfort.com];Host:[crlf]DropProxy:[lf]
+--------------------------------------------------
+Name: we2026 | رفع سرعة رواتر منتهي جيجات  | Type: 3
+SNI: assessment.ekb.eg
+--------------------------------------------------
+Name: we2026 | كل رواتر الخلصانة جيجات  | Type: 3
+SNI: shakwa.eg
+--------------------------------------------------
+Name: we2026 | تثبيت جيجات رواتر او رفع سرعة الضعيفة  | Type: 3
+SNI: mobile.shakwa.eg
+--------------------------------------------------
+Name: dqUOrzxhsG1CFghQ3uU1NzsAbPfOyKPvRLldkOwHKeEoHsuD/jdmhcWam+DiDmg50dYbHL2oz4/43icgI1onQZTDacBn2jZVQ+PbKjwfMwg= | Type: 3
+SNI: cdom.ekb.eg
+--------------------------------------------------
+Name: Wifi10Gتثبيت جيجات الانترنت الارضي وي | Type: 3
+SNI: ci-mf4.ekb.eg
+--------------------------------------------------
+Name: Wifiرفع سرعة رواتر WE المستهلاك جيجات | Type: 3
+SNI: study.ekb.eg
+--------------------------------------------------
+Name: 🔵ذياده السرعة للرواتر الضعيفةWifi | Type: 3
+SNI: digital.gov.eg
+--------------------------------------------------
+Name: الجديد رفع سرعات مع تثبيت رواتر وي Wifi | Type: 3
+SNI: www.mod.gov.eg
+--------------------------------------------------
+Name: رفع سرعه{تثبيت جيجات}Wifi | Type: 3
+SNI: invigilate.ekb.eg
+--------------------------------------------------
+Name: b9EmajQ+YEZvvZ8YCkJbLMl5A75p8IvauSQ6u7M5FWjlnsMH1BtUrtqoqCgxyQZ3 | Type: 3
+SNI: sandboxlms.ekb.eg
+--------------------------------------------------
+Name: [Wifi] we تثبيت جيجات واي فاي | Type: 3
+SNI: repository.ekb.eg
+--------------------------------------------------
+Name: Wifi[تثبيت الجيجات ورفع سرعه] | Type: 3
+SNI: eservice.incometax.gov.eg
+--------------------------------------------------
+Name: Wifi[ رفع سرعه الوي فاي الضعيف وي] | Type: 3
+SNI: tagned.mod.gov.eg
+--------------------------------------------------
+Name: فودافون انترنت عالي الجودة2026 | Type: 9
+Config: vless://e5cc16a6-ea42-46b2-82ae-ad2157e1641b@104.18.6.178:2082?path=%2Ffp&security=none&encryption=none&host=hhlfy.twiladaphne.ndjp.net&type=ws#%5B%D8%A7%D8%B3%D8%AA%D8%A7%D8%B0%D9%83%20%D8%AD%D9%85%D9%88%E2%9A%A1%5D%20CA
+--------------------------------------------------
+Name: انظامة فليكس جميع خطوط فودافون | Type: 9
+Config: vless://e5cc16a6-ea42-46b2-82ae-ad2157e1641b@experimental.speedtest.net:2082?path=%2Ffp&security=none&encryption=none&host=hhlfy.twiladaphne.ndjp.net&type=ws#%5B%D8%A7%D8%B3%D8%AA%D8%A7%D8%B0%D9%83%20%D8%AD%D9%85%D9%88%E2%9A%A1%5D%20CA
+--------------------------------------------------
+Name: خطوط فودافون و رواتر اتصالات الخلصانه | Type: 9
+Config: vless://e5cc16a6-ea42-46b2-82ae-ad2157e1641b@ahang-alpha.ir:2082?path=%2Ffp&security=none&encryption=none&host=hhlfy.twiladaphne.ndjp.net&type=ws#%5B%D8%A7%D8%B3%D8%AA%D8%A7%D8%B0%D9%83%20%D8%AD%D9%85%D9%88%E2%9A%A1%5D%20CA
+--------------------------------------------------
+Name: رفع سرعه بعض رواتر فودافونWifi | Type: 3
+SNI: dealer.salesapplication.vodafone.com.eg
+--------------------------------------------------
+Name: رواتر اتصالات خلصان ارفع Wifi💪🏻⚡ | Type: 9
+Config: vless://[id]@www.nagwa.com:443?path=[path]&security=tls&encryption=none&insecure=1&host=[server]&type=ws&allowInsecure=1&sni=[server]#vless%20twws
+--------------------------------------------------
+Name: تثبيت جيجات رواتر اتصالات ورفع سرعه | Type: 9
+Config: vmess://eyJhZGQiOiJ3d3cubmFnd2EuY29tIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ3d3cubmFnd2EuY29tLmV0aXMuYmFoZ2F0LmluZGV2cy5pbiIsImlkIjoiZDQ0ODQ0ODgtYjM4My0xMWYxLThlMWYtNjM0MzQwMWZiOWQ4IiwibmV0Ijoid3MiLCJwYXRoIjoiL3ZwbmphbnRpdCIsInBvcnQiOiI4MCIsInBzIjoidmlwIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiItLS0iLCJ2IjoiMiJ9
+--------------------------------------------------
+Name: 1️⃣تثبيت جيجات رواتر اتصالات(2026) | Type: 3
+SNI: ekb.eg
+--------------------------------------------------
+Name: 2️⃣تثبيت جيجات رواتر اتصالات(2026) | Type: 3
+SNI: portal.ekb.eg
+--------------------------------------------------
+Name: 3️⃣تثبيت جيجات واي فاي اتصالات(2026) | Type: 3
+SNI: mab.etisalat.com.eg
+--------------------------------------------------
+Name: 20264️⃣تثبيت جيجات رواتر اتصالات+WE | Type: 3
+SNI: analytics.ekb.eg
+--------------------------------------------------
+Name: 5️⃣رفع سرعة جميع رواتر اتصالات الخلصانة(2026) | Type: 2
+Payload: GET / HTTP/1.1[crlf]Host: [rlb][crlf]Connection: Upgrade[crlf]User-Agent: [ua][crlf]Upgrade: websocket[crlf][crlf]
+--------------------------------------------------
+Name: e& | Etisalatاتصالات انترنت بدون باقة | Type: 3
+SNI: jedeviensclient.gbp.ma
+--------------------------------------------------
+Name: اي أند - ببلاش Etisalat | Type: 3
+SNI: 3ds.mdp-eg.com
+--------------------------------------------------
+Name: بدون جنيه لخط اتصالات Etisalat | Type: 3
+SNI: www.eand.com.eg
+--------------------------------------------------
+Name: انترنت متجدد لخطوط اتصالاتEtisalat | Type: 3
+SNI: secure-acs2ui-b1.wibmo.com
+--------------------------------------------------
+Name: نت فري لكل خطوط اتصالات مصرEtisalat | Type: 3
+SNI: ap.gateway.mastercard.com
+--------------------------------------------------
+Name: {🍊}انترنت مسدچ اورنچ = 2026 | Type: 9
+Config: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.216:8080#%F0%9F%87%B3%F0%9F%87%B1%5B%D9%81%D9%88%D8%AF%D8%A7%D9%81%D9%88%D9%86%20%D8%B3%D9%88%D8%B4%D9%8A%D8%A7%D9%84%20%D8%AD%D9%85%D9%88%5D%20ss-NL
+--------------------------------------------------
+Name: line | Vodafone + Orange {🍎}  | Type: 1
+Payload: HTTP/2.0  200[crlf]Host:[random=chaparrita.colochita.org;about.meituan.com;tv.kankan.com;store.steampowered.com;map.baidu.com;list.tmall.com;yandex.com;qzone.qq.com;v.qq.com;y.qq.com;www.bb.com.br;ok.ru;www.dropbox.com;www.epicgames.com;youku.com;sll.zc.qq.com;www.tiktok.com;tidal.com;www.funk.com;gsuite.google.com;www.voxer.com]
+200 Connection established
+Proxy-Connection: close
+Connection-Keep-true
+Control-Cache: no-cache
+Content-Length: 9999999999999999999
+User-Agent: Yes 
+Content-Encoding: 88888888
+Content-Language: 00000000
+Content-Length: 55555555
+Content-Location:33333333[crlf]
+--------------------------------------------------
+Name: Cocktails - اورنج وفودافون | Type: 1
+Payload: GET / HTTP/1.1[crlf]Host: migs.mastercard.com.au[crlf]Upgrade: websocket[crlf]Connection: Upgrade[crlf]Sec-WebSocket-Key: [split][crlf][crlf]
+--------------------------------------------------
+Name: 🇪🇬Egypt - اورنج مجانا | Type: 8
+--------------------------------------------------
+Name: (OpenVPN-UDP)=تسريع الالعاب | Type: 11
+--------------------------------------------------
+Name: UDP - All other networks🌏 | Type: 8
+--------------------------------------------------
+Name: UDP - شبكات والدول المتعدده | Type: 8
+--------------------------------------------------
+Name: Orange MNOs(🧲UDP) | Type: 8
+--------------------------------------------------
+Name: {🚀}saily=esim | Type: 9
+Config: vless://[id]@104.18.13.124:443?path=[path]&security=tls&encryption=none&insecure=1&host=[server]&type=ws&allowInsecure=1&sni=[server]#vless%20twws
+--------------------------------------------------
+Name: {🚀}{esim}=maya | Type: 9
+Config: trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.127.215:443?security=tls&headerType=none&type=tcp&sni=Google.com#ZEKO
+--------------------------------------------------
+Name: {🚀}esim= saily | Type: 9
+Config: vless://[id]@saily.com:443?path=[path]&security=tls&encryption=none&insecure=1&host=[server]&type=ws&allowInsecure=1&sni=[server]#vless%20twws
+--------------------------------------------------
+Name: RBM eSIM2(🌏) | Type: 3
+SNI: a-trust.at
+--------------------------------------------------
+Name: RBM eSIM(🌏) | Type: 3
+SNI: a-trust.at
+--------------------------------------------------
+Name: esim fristy{🌍} | Type: 3
+SNI: developers.intercom.com
+--------------------------------------------------
+Name: eSIM GO - Electronic chips(🌍) | Type: 3
+SNI: www.virginconnect.com
+--------------------------------------------------
+Name: UK esimانترنت لشريحه(🌐) | Type: 9
+Config: trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@216.238.104.154:443?security=tls&headerType=none&type=tcp&sni=smarty.co.uk#ZEKO
+--------------------------------------------------
+Name: redbull mobile esim{🌐} | Type: 9
+Config: trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.112.13:443?security=tls&headerType=none&type=tcp&sni=a-trust.at#ZEKO
+--------------------------------------------------
+Name: {free} eSim&world🌐 | Type: 3
+SNI: status.stripe.com
+--------------------------------------------------
+Name: {🌏}اتصالات و اورنج &  سوشيال فري | Type: 2
+Payload: HTTP/2.0  200[crlf]Host:[random=chaparrita.colochita.org;about.meituan.com;tv.kankan.com;store.steampowered.com;map.baidu.com;list.tmall.com;yandex.com;qzone.qq.com;v.qq.com;y.qq.com;www.bb.com.br;ok.ru;www.dropbox.com;www.epicgames.com;youku.com;sll.zc.qq.com;www.tiktok.com;tidal.com;www.funk.com;gsuite.google.com;www.voxer.com]
+200 Connection established
+Proxy-Connection: close
+Connection-Keep-true
+Control-Cache: no-cache
+Content-Length: 9999999999999999999
+User-Agent: Yes 
+Content-Encoding: 88888888
+Content-Language: 00000000
+Content-Length: 55555555
+Content-Location:33333333[crlf]
+--------------------------------------------------
+Name: 🌎انترنت لبعض شرائح الـesim الخلصانه | Type: 3
+SNI: my.1global.com
+--------------------------------------------------
+Name: 🌏انترنت خطوط عالمية - فودافون - والمزيد | Type: 9
+Config: vless://[id]@www.speedtest.net:443?path=[path]&security=tls&encryption=none&insecure=1&host=[server]&type=ws&allowInsecure=1&sni=[server]#vless%20twws
+--------------------------------------------------
+Name: 🌍 متنوع العروض@المزيد من الخطوط | Type: 3
+SNI: [rotate=www.ekb.eg;www.eand.com.eg;m.facebook.com;m.youtube.com;c.whatsapp.net;cdn.whatsapp.com;m.tiktok.com;pubg.com;Spotify.com;speedtest.net;ptldynamic.play.etisalat.eg;etisalatnews.com;m.pupgmobile.com;twistmena.com;Spotify.com;deezer.com;Napster.com;Soundcloud.com;zoom.com;Wikipedia.org;free.facebook.com;Twitter.com;wechat.com;Instagram.com;google.com;Skype.com;line.com;snapchat.com;Linkedin.com;tiktok.com;viskit.com;likee.com;pinterest.com;apple.com;flickr.com;Netflix.com;Hulu.com;iflix.com;fast.com;bein.com;Amazon.com]
+--------------------------------------------------
+Name: باقة 3جنيه اتصالات بيزنسEtisalat | Type: 3
+SNI: pink-whatsapp.net
+--------------------------------------------------
+Name: رواتر وي مع رواتر اورنج المنتهيWifi(1) | Type: 3
+SNI: nagwa.com
+--------------------------------------------------
+Name: اورنج الانترنت الاراضي رفع سرعهWifi(2) | Type: 3
+SNI: accounts.nagwa.com
+--------------------------------------------------
+Name: واي فاي شركة اورنج مع شركة ويWifi(3) | Type: 3
+SNI: contents.nagwa.com
+--------------------------------------------------
+Name: رفع سرعة رواتر اتصالات الخلصانWifi | Type: 3
+SNI: myetisalat-app.speedtestcustom.com
+--------------------------------------------------
+Name: تثبيت بعض باقات اورنج فري ماكس - جو | Type: 3
+SNI: speedtestob.orange.eg
+--------------------------------------------------
+Name: انترنت لخطوط اتصالات بيزنسEtisalat | Type: 3
+SNI: C.whatsapp.net
+--------------------------------------------------
+Name: رفع باقه حكايه خلصانه ميجاتEtisalat | Type: 3
+SNI: d12blymyuxus8r.cloudfront.net
+--------------------------------------------------
+Name: كروت الفكه دقايق السوشيالEtisalat | Type: 3
+SNI: v.whatsapp.net
+--------------------------------------------------
+Name: خط اتصالات انترنت بالهديه اليوميةEtisalat | Type: 3
+SNI: etisalat.amenli.com
+--------------------------------------------------
+Name: {1🟩}🇪🇬Etisalat2026 = اعلى جوده | Type: 3
+SNI: dashboard.hcaptcha.com
+--------------------------------------------------
+Name: {2🟩}🇪🇬Etisalat2026 = اعلى جوده | Type: 3
+SNI: tg.hcaptcha.com
+--------------------------------------------------
+Name: {3🟩}🇪🇬Etisalat2026 = اعلى جوده | Type: 3
+SNI: assets.hcaptcha.com
+--------------------------------------------------
+Name: {4}🇪🇬Etisalat2026 = اعلى جوده | Type: 3
+SNI: sentry.hcaptcha.com
+--------------------------------------------------
+Name: {5}🇪🇬Etisalat2026 = اعلى جوده | Type: 3
+SNI: docs.hcaptcha.com
+--------------------------------------------------
+Name: [🇪🇬][EGY] [ Wifi ETISALAT WE UNLIMITED] | Type: 3
+SNI: assessment.ekb.eg
+--------------------------------------------------
+Name:  🇪🇬Egypt- Wifi We Router Free New | Type: 3
+SNI: telecomegypt.com.eg
+--------------------------------------------------
+Name: 🇪🇬Egypt- Wifi We Demo Lift | Type: 3
+SNI: mobile.te.eg
+--------------------------------------------------
+Name: 🇪🇬Egypt- Wifi We Upload | Type: 3
+SNI: facebook.egfwd.com
+--------------------------------------------------
+Name: [🇪🇬][EGY] [ORANGE GO Game] | Type: 3
+SNI: esports.pubgmobile.com
+--------------------------------------------------
+Name: [🇪🇬][EGY] [WE Playstation 85] | Type: 3
+SNI: www.playstation.com
+--------------------------------------------------
+Name: [🇪🇬][EGY] [TELCOM UNLIMITED] | Type: 3
+SNI: m.play.etisalat.eg
+--------------------------------------------------
+Name: [🇪🇬][EGY] [Etisalat Free] | Type: 3
+SNI: etisalatnews.com
+--------------------------------------------------
+Name: [🇪🇬][EGY] [ORANGE FREE 1] | Type: 3
+SNI: openid.orange.eg
+--------------------------------------------------
+Name: [🇪🇬][EGY] [ORANGE FREE 2] | Type: 3
+SNI: speedtestob.orange.eg
+--------------------------------------------------
+Name: 🇪🇬Egypt- Wifi Orange Raise | Type: 3
+SNI: dsl.orange.eg
+--------------------------------------------------
+Name: 🇪🇬Egypt- Orange Router New Free | Type: 3
+SNI: notify.tripleplay.orange.eg
+--------------------------------------------------
+Name: [🇪🇬][EGY] [Wifi Vodafone Speed] | Type: 3
+SNI: presidency.eg
+--------------------------------------------------
+Name: [🇪🇬][EGY] [ Wifi Vodafone Router NEW] | Type: 3
+SNI: www.tedata.Vodafone.eg
+--------------------------------------------------
+Name: 🇪🇬Egypt Wifi Vodafone [1] | Type: 3
+SNI: www.tedata.vodafone.eg
+--------------------------------------------------
+Name: 🇪🇬Egypt Wifi Vodafone [2] | Type: 3
+SNI: vodafoneeg.sc.omtrdc.net
+--------------------------------------------------
+Name:  🇪🇬Egypt Wifi Vodafone [3] | Type: 3
+SNI: epayments.vodafone.com.eg
+--------------------------------------------------
+Name:  🇪🇬Egypt- Vodafone Flex | Type: 3
+SNI: c.whatsapp.com
+--------------------------------------------------
+Name: {جديد تحويل باقة البلايستيشن وي}{PUBG} | Type: 3
+SNI: wraith.playstation.com
+--------------------------------------------------
+Name: خطوط أي أند - للهديه اليوميةEtisalat | Type: 3
+SNI: www.amenli.com
+--------------------------------------------------
+Name: تحويل للكل ميجات اليوتيوبYouTube | Type: 3
+SNI: m.youtube.com
+--------------------------------------------------
+Name: تحويل للكل ميجات الوتسWhatsApp | Type: 3
+SNI: web.whatsapp.com
+--------------------------------------------------
+Name: تحويل للكل ميجات الفيسبوك- Facebook | Type: 3
+SNI: m.facebook.com
+--------------------------------------------------
+Name: باقة بلايستيشن وي(1)PUBG🎮 | Type: 3
+SNI: pre-sg.creatorhub.pubgmobile.com
+--------------------------------------------------
+Name: باقة بلايستيشن وي(2)PUBG🎮 | Type: 3
+SNI: cdn.media-nonprod.dingo.ea.com
+--------------------------------------------------
+Name: باقة بلايستيشن وي(3)PUBG🎮 | Type: 3
+SNI: xdi.ea.com
+--------------------------------------------------
+Name: تحويل للكل ميجات باقات ببجيPUBG | Type: 3
+SNI: pubg.gamespress.com
+--------------------------------------------------
+Name: تحويل جيجات البلاي رواتر ويPUBG | Type: 3
+SNI: ea.com
+--------------------------------------------------
+Name: {AMZ}= تحويل ميجات امازون | Type: 3
+SNI: Amazon.com
+--------------------------------------------------
+Name: تحويل  للكل ميجات تطبيق شاهد | Type: 3
+SNI: www.shahid.mbc.net
+--------------------------------------------------
+Name: تحويل للكل ميجات نتفلكس | Type: 3
+SNI: rocchireport.netflix.com
+--------------------------------------------------
+Name: تحويل للكل ميجات المزيكاSoundCloud | Type: 3
+SNI: open.spotify.com
+--------------------------------------------------
+Name: تحويل ميجات العاب خطوط Etisalat | Type: 3
+SNI: cms.virginmobile.sa
+--------------------------------------------------
+Name: تحويل ميجات جميع باقات السوبر العاب Etisalat | Type: 3
+SNI: cdn.qstv.on.epicgames.com
+--------------------------------------------------
+Name: [🌐][all] [Facebook Bundle] | Type: 3
+SNI: facebook.com
+--------------------------------------------------
+Name: [🌐][all] [Whatsapp Bundle] | Type: 3
+SNI: whatsapp.net
+--------------------------------------------------
+Name: [🌐][all] [Instagram Bundle] | Type: 3
+SNI: instagram.com
+--------------------------------------------------
+Name: [🌐][all] [Telegram Bundle] | Type: 3
+SNI: web.telegram.org
+--------------------------------------------------
+Name: [🌐][all] [YouTube Bundle] | Type: 3
+SNI: m.youtube.com
+--------------------------------------------------
+Name: [🌐][all] [TikTok Bundle] | Type: 3
+SNI: m.tiktok.com
+--------------------------------------------------
+Name: [🌐][all] [Viber Bundle] | Type: 3
+SNI: viber.com
+--------------------------------------------------
+Name: تحويل باقة بلايستيشن وي(🟦PUBG) | Type: 9
+Config: trojan://9f49e514-ff69-4510-a2d2-2c11f74c5352@tipsdunya.com:8443?security=tls&headerType=none&type=tcp&sni=store.epicgames.com#%D8%A8%D8%A8%D8%AC%D9%8A%20%3D%20Hamo
+--------------------------------------------------
+Name: تحویل میجات سناب شاتSnapchat | Type: 3
+SNI: help.snapchat.com
+--------------------------------------------------
+Name: تحويل ميجات تويتر Twitter | Type: 3
+SNI: support.x.com
+--------------------------------------------------
+Name: {V2}حول ميجات الفيسبوك[Facebook] | Type: 9
+Config: trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@45.63.30.142:443?security=tls&headerType=none&type=tcp&sni=www.my-od.facebook.com#ZEKO%3D%20%D8%AA%D8%AD%D9%88%D9%8A%D9%84%20%D9%85%D9%8A%D8%AC%D8%A7%D8%AA
+--------------------------------------------------
+Name: {V2}حول ميجات الواتس[WhatsApp] | Type: 9
+Config: trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@45.63.30.142:443?security=tls&headerType=none&type=tcp&sni=faq.whatsapp.com#ZEKO%3D%20%D8%AA%D8%AD%D9%88%D9%8A%D9%84%20%D9%85%D9%8A%D8%AC%D8%A7%D8%AA
+--------------------------------------------------
+Name: {V2}حول ميجات اليوتيوب[YouTube] | Type: 9
+--------------------------------------------------
+Name: {V2}حول ميجات التيك توك[TikTok] | Type: 9
+Config: trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@45.63.30.142:443?security=tls&headerType=none&type=tcp&sni=business.tiktok.com#ZEKO%3D%20%D8%AA%D8%AD%D9%88%D9%8A%D9%84%20%D9%85%D9%8A%D8%AC%D8%A7%D8%AA
+--------------------------------------------------
+Name: {V2}حول ميجات سوبر العاب[Etisalat] | Type: 9
+Config: trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@45.63.30.142:443?security=tls&headerType=none&type=tcp&sni=cms.virginmobile.sa#ZEKO%3D%20%D8%AA%D8%AD%D9%88%D9%8A%D9%84%20%D9%85%D9%8A%D8%AC%D8%A7%D8%AA
+--------------------------------------------------
+Name: {V2}حول ميجات سوبر العاب[Etisalat - e&] | Type: 9
+Config: trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@45.63.30.142:443?security=tls&headerType=none&type=tcp&sni=compass-service-prod.ecosec.on.epicgames.com#ZEKO%3D%20%D8%AA%D8%AD%D9%88%D9%8A%D9%84%20%D9%85%D9%8A%D8%AC%D8%A7%D8%AA
+--------------------------------------------------
+Name: [🇹🇷]Turkey|Vodafone WhatsApp Bundle | Type: 3
+SNI: www.whatsapp.com.tr
+--------------------------------------------------
+Name: [🇩🇿]Algeria|DJEZZY|OOREDOO Facebook | Type: 3
+SNI: m.facebook.com
+Payload: GET \/ HTTP\/1.1[crlf]Host: wsclan.codefyinc.com[crlf]Connection: Upgrade[crlf]Upgrade: WebSocket[crlf][crlf]
+--------------------------------------------------
+Name: [🇩🇿]Algeria|OOREDOO Facebook=3 | Type: 3
+SNI: api.osnplus.com
+--------------------------------------------------
+Name: [🇩🇿]Pakistan|UFONE Instagram Bundle | Type: 3
+SNI: web.instagram.com
+--------------------------------------------------
+Name: [🇩🇿]Algeria|OOREDOO Free 5(Some Areas) | Type: 3
+SNI: cdn.jwplayer.com
+--------------------------------------------------
+Name: [🇵🇰]Pakistan|TELENOR WhatsApp | Type: 3
+SNI: yowhatsapp.net
+--------------------------------------------------
+Name: [🇵🇰]Pakistan|ZONG Google Map Offer | Type: 3
+SNI: www.map.google.com
+--------------------------------------------------
+Name: [🇵🇰]Pakistan|ZONG Free | Type: 3
+SNI: www.lbc.zongtv.pk
+--------------------------------------------------
+Name: [🇸🇦]Saudi|Mobily 04 20 60 | Type: 3
+SNI: www.youtube.com
+--------------------------------------------------
+Name: 🇲🇦Morocco Inwi6⭐[30DH] OVPN | Type: 2
+SNI: smsinfo.orange.ma
+Payload: HEAD / HTTP/1.1[crlf]Host: help.twitter.com[crlf][crlf][split]CF-RAY / HTTP/1.1[crlf]Host:[rlb][crlf]Connection: Upgrade[crlf]Upgrade: Websocket[crlf]x-firewallfalcon-port: <port> [crlf][crlf]
+--------------------------------------------------
+Name: 🇲🇦Morocco INWI+WIN⭐6  🛡️OVPN | Type: 2
+SNI: cloudflare.sc-cdn.net
+Payload: GET / HTTP/1.1 [lf]Host: video.pscp.tv[lf][lf][split]ACL / HTTP/1.1 [lf]Host: [rlb] [crlf]Connection:[lf]Upgrade: Websocket[lf][lf]
+--------------------------------------------------
+Name: 🇲🇦Morocco Win6⭐ [لا يوجد حد للسرعة] | Type: 6
+SNI: cloudflare.sc-cdn.net
+Payload: GET /cdn-cgi HTTP/1.1 [lf]Host: video.pscp.tv[lf][lf]ACL / HTTP/1.1 [lf]Host: [rlb] [crlf]Connection:[lf]Upgrade: Websocket[lf][lf]
+--------------------------------------------------
+Name: 🇲🇦Morocco Iam6⭐ New | Type: 7
+SNI: [rlb]
+Payload: GET wss://[rlb] HTTP/1.1[crlf]Host: [rlb] [crlf]Upgrade: WebServer(Cloudflare)[crlf][crlf]
+--------------------------------------------------
+Name: 🇲🇦Morocco IAM⭐6 SSL  | Type: 3
+SNI: google.com
+Payload: GET /cdn-cgi/trace HTTP/1.1[lf]Host: investor.snap.com[crlf][crlf]PATCH / HTTP/1.1[crlf]Host: [rlb][crlf]Upgrade: Websocket[crlf][crlf]
+--------------------------------------------------
+Name: 🇲🇦Morocco IAM6⭐(UDPX) | Type: 11
+SNI: www.yoxo.ma
+--------------------------------------------------
+Name: 🇲🇦Morocco [رفع سرعة راوتر انوي+ارونج+اتصالات] | Type: 3
+SNI: stl.speedtest.contabo.net:8080
+Payload: GET / HTTP/1.1[crlf]Host: [rlb][crlf]X-Online-Host: [rlb][crlf]Connection: Upgrade[crlf]User-Agent: [ua][crlf]Upgrade: websocket[crlf][crlf]
+--------------------------------------------------
+Name: 🇲🇦Morocco Inwi6⭐VIP[OVPN] | Type: 2
+SNI: [rlb]
+Payload: GET /cdn-cgi HTTP/1.1 [lf]Host: video.pscp.tv[lf][lf][split]ACL / HTTP/1.1 [lf]Host: [rlb][crlf]Connection:[lf]Upgrade: Websocket[lf][lf]
+--------------------------------------------------
+Name: {🇩🇪}سوا مجاني | Type: 9
+Config: vless://[id]@172.65.90.47:443?path=[path]&security=tls&encryption=none&insecure=1&host=[server]&type=ws&allowInsecure=1&sni=[server]#vless%20twws
+--------------------------------------------------
+Name: {🇮🇶}اسياسيل وزين العراق | Type: 9
+Config: trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@216.238.104.154:443?security=tls&headerType=none&type=tcp&sni=alt13.yt3.ggpht.com#ZEKO
+--------------------------------------------------
+Name: {🇩🇪}سوا مجاني - انترنت | Type: 9
+Config: trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@45.63.30.142:443?security=tls&headerType=none&type=tcp&sni=www.gossipglove.com#ZEKO%3D%20%D8%AA%D8%AD%D9%88%D9%8A%D9%84%20%D9%85%D9%8A%D8%AC%D8%A7%D8%AA
